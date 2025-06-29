@@ -1,0 +1,6 @@
+
+{
+  "name": "Facturexpress - AI Invoicing",
+  "description": "A modern, beautiful, and intuitive invoicing application for freelancers and small businesses. It streamlines billing with client/product management, professional invoice creation, and a powerful AI assistant, all within a browser-based PWA.",
+  "requestFramePermissions": []
+}
