@@ -1,0 +1,6 @@
+
+{
+  "name": "FactureXpress - Invoicing",
+  "description": "A modern, beautiful, and intuitive invoicing application for freelancers and small businesses. It streamlines billing with client/product management and professional invoice creation, all within a browser-based PWA.",
+  "requestFramePermissions": []
+}
